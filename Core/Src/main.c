@@ -64,11 +64,18 @@ int main()
     if (ButtonGetState() == 1)
     {
       Led_Control(LED_GREEN, ON_LED);
+      Led_Control(LED_BLUE, ON_LED);
+      Led_Control(LED_ORANGE, ON_LED);
+      Led_Control(LED_RED, ON_LED);
     }
     else
     {
       Led_Control(LED_GREEN, OFF_LED);
+      Led_Control(LED_BLUE, OFF_LED);
+      Led_Control(LED_ORANGE, OFF_LED);
+      Led_Control(LED_RED, OFF_LED);
     }
   }
   return 0;
 }
+
